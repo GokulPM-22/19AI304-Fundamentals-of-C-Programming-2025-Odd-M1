@@ -84,7 +84,23 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+
+#define PI 3.14159
+
+int main()
+{
+    const int DAYS = 7;
+
+    printf("Value of PI = %f\n", PI);
+    printf("Value of DAYS = %d\n", DAYS);
+
+    return 0;
+}
 # Output:
+Value of PI = 3.141590
+Value of DAYS = 7
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -108,7 +124,28 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int age = 20;
+    float height = 5.8f;
+    double salary = 25000.5678;
+    char grade = 'A';
+
+    printf("Integer value = %d\n", age);
+    printf("Float value = %f\n", height);
+    printf("Double value = %lf\n", salary);
+    printf("Character value = %c\n", grade);
+
+    return 0;
+}
 # Output:
+Integer value = 20
+Float value = 5.800000
+Double value = 25000.567800
+Character value = A
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
