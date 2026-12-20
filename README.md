@@ -45,14 +45,7 @@ int main()
     return 0;
 }
 # Output:
-Integer literal: 10
-Size of integer: 4 bytes
-Float literal: 3.140000
-Size of float: 4 bytes
-Character literal: A
-Size of character: 4 bytes
-String literal: Hello C
-Size of string: 8 bytes
+<img width="290" height="247" alt="1 exp 1" src="https://github.com/user-attachments/assets/8e15802d-848d-43f4-8e64-5d19c1ef1e24" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -98,8 +91,7 @@ int main()
     return 0;
 }
 # Output:
-Value of PI = 3.141590
-Value of DAYS = 7
+<img width="287" height="81" alt="1 exp 2" src="https://github.com/user-attachments/assets/106ac7a2-ddfe-467d-9639-abc35d6b55e9" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -141,10 +133,8 @@ int main()
     return 0;
 }
 # Output:
-Integer value = 20
-Float value = 5.800000
-Double value = 25000.567800
-Character value = A
+<img width="337" height="135" alt="1 exp 3" src="https://github.com/user-attachments/assets/318fb77f-7109-485d-983a-b5583f8904bc" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -221,10 +211,8 @@ int main()
     return 0;
 }
 # Output:
-Integer value = 20
-Float value = 5.800000
-Double value = 25000.567800
-Character value = A
+<img width="287" height="437" alt="1 exp 4" src="https://github.com/user-attachments/assets/3f1dabd7-ae92-425b-aaf8-2ca2c4b55c72" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -298,8 +286,7 @@ int main()
     return 0;
 }
 # Output:
-Enter a character: a
-Vowel
+<img width="252" height="86" alt="1 exp 5" src="https://github.com/user-attachments/assets/81e71d12-8627-48dc-b8b7-3ea5fef8006a" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
