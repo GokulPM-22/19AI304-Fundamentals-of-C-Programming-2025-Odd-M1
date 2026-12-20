@@ -147,6 +147,7 @@ Double value = 25000.567800
 Character value = A
 
 # Result: 
+Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
@@ -184,7 +185,47 @@ Character value = A
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    // Arithmetic operations
+    printf("\nArithmetic Operations:\n");
+    printf("Sum = %d\n", a + b);
+    printf("Difference = %d\n", a - b);
+    printf("Product = %d\n", a * b);
+
+    if (b != 0)
+    {
+        printf("Quotient = %d\n", a / b);
+        printf("Remainder = %d\n", a % b);
+    }
+    else
+    {
+        printf("Division by zero is not allowed.\n");
+    }
+
+    // Bitwise operations
+    printf("\nBitwise Operations:\n");
+    printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+    printf("Left Shift of a = %d\n", a << 1);
+    printf("Right Shift of a = %d\n", a >> 1);
+
+    return 0;
+}
 # Output:
+Integer value = 20
+Float value = 5.800000
+Double value = 25000.567800
+Character value = A
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -229,7 +270,37 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    char ch;
+
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+
+    (ch >= '0' && ch <= '9') ?
+        printf("Digit\n") :
+
+    ((ch >= 'A' && ch <= 'Z') ||
+     (ch >= 'a' && ch <= 'z')) ?
+
+        ((ch == 'a' || ch == 'e' ||
+          ch == 'i' || ch == 'o' ||
+          ch == 'u' || ch == 'A' ||
+          ch == 'E' || ch == 'I' ||
+          ch == 'O' || ch == 'U') ?
+          printf("Vowel\n") :
+          printf("Consonant\n")) :
+
+        printf("Special Symbol\n");
+
+    return 0;
+}
 # Output:
+Enter a character: a
+Vowel
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
